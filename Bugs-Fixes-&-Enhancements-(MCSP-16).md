@@ -1,4 +1,5 @@
 **NOTE:** *This page covers all bug fixes and enhancements enacted by MCSP-16 Team 1*
+#
 
 # General
 - Enhancement: Updated favicon to current Galvanize Logo
