@@ -1,5 +1,6 @@
 # Welcome to the Hacking-Transitions Wiki!
-
+- This Wiki was created to serve as a rolling compendium of updates, fixes, and resources. 
+- When it's your team's turn to work on this project, please update this Wiki!
 
 ## Table of Contents
 - [Application Overview](https://github.com/gschool-blue-ocean/hacking-transitions/wiki/Application-Overview)
