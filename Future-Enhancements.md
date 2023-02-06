@@ -1,2 +1,0 @@
-- Update Student & Admin Pages UI to match new styling on Login Page
--
