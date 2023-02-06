@@ -7,7 +7,7 @@
 - *“Firebase is a mobile and web application development platform by Google. It offers various features such as real-time database, authentication, hosting, cloud storage, and many more to help developers build and scale their applications.”* - ChatGPT
 - [Firebase Website](https://firebase.google.com/) / [Firebase Docs](https://firebase.google.com/docs/) / [Firebase Auth Docs](https://firebase.google.com/docs/reference/js/auth.auth)
 - [Firebase Fundamentals (YouTube - Firebase)](https://youtu.be/rQvOAnNvcNQ)
-- [React Authentication Crash Course With Firebase And Routing](YouTube - WebDev Simplified)](https://youtu.be/PKwu15ldZ7k)
+- [React Authentication Crash Course With Firebase And Routing(YouTube - WebDev Simplified)](https://youtu.be/PKwu15ldZ7k)
 
 ## Redux
 - *“Redux is a JavaScript library for managing application state. It is often used with React to manage the state of a single-page application. Redux provides a centralized store for the application state and uses strict rules for updates to that state through actions and reducers. This helps to manage complex state changes and makes it easier to debug the application.”* - ChatGPT
