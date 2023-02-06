@@ -13,6 +13,7 @@
 - Update Student Page UI & modals to match new styling on the Login Page & Register Modal
 - Continue to enhance the "Edit Profile Information" Modal, remove unnecessary information
 - Hide checklist actions that are not applicable to the student, add a way to self-select what is applicable... modal maybe on first-time login?
+- Checklist "Success!" alert should only appear if valid update was submitted and successful
 
 # Admin Page
 - Update Admin Page UI & modals to match new styling on the Login Page & Register Modal
