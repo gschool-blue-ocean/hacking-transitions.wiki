@@ -1,5 +1,5 @@
 
-
+**NOTE:** *This page provides references and information concerning basic Git procedures & workflow*
 
 
 ![Image](https://user-images.githubusercontent.com/114496707/210635635-783dbe27-f1ef-4052-bbed-03a03353038e.png)
