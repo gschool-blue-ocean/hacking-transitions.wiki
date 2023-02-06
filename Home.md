@@ -1,5 +1,6 @@
 # Welcome to the Hacking-Transitions Wiki!
-- This Wiki was created to serve as a rolling compendium of updates, fixes, recommendations for future improvements, and a list of resources regarding this projects tech stack. 
+- This Wiki was created originally by MCSP-16 Team-1 to serve as a rolling compendium of updates, fixes, recommendations for future improvements, and a list of resources regarding this project's tech stack. 
+
 - *When it's your team's turn to work on this project, please update this Wiki!*
 
 ## Table of Contents
