@@ -32,4 +32,6 @@
 - Enhancement: Messages display the date in local time now instead of Greenwich Mean Time
 - Enhancement: Updated styling on the admin dashboard to dynamically resize the font and lengthened display of MCSP student account list containers
 - Enhancement: Refactored placeholder data on the Edit page to properly reflect input data format
+- Enhancement: defaulted "Cohorts" and "Chat" components to OPEN
 - Removed sort feature (was not working properly)
+
