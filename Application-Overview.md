@@ -1,3 +1,3 @@
-#Start Here
+# Start Here
 - **Note:** this project was developed using the Next.js framework, thus, it would serve your team well to research and understand the implementation of Next.js, the Next.js directory convention, and Next.js's built-in API (bundled into the frontend framework). See [Tech Stack Resources & Docs](https://github.com/gschool-blue-ocean/hacking-transitions/wiki/Tech-Stack-References-&-Docs) for more info.
-- Before touching any code, it is highly recommended to READ THROUGH THE README and review all tech stack references to understand how this application works. THIS WILL SAVE YOU TIME AND WASTED ENERGY!
+- Before touching any code, it is highly recommended to **[READ THROUGH THE README](https://github.com/gschool-blue-ocean/hacking-transitions/blob/main-mcsp16-team1/README.md)** and review all tech stack references to understand how this application works. THIS WILL SAVE YOU TIME AND WASTED ENERGY!
