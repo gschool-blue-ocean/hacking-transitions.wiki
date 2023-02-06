@@ -1,14 +1,25 @@
 # General
-- Update Student & Admin Pages UI to match new styling on Login Page
-- Update all modals match styling of Register Modal on Login Page
+- Update Student & Admin Pages UI to match new styling on the Login Page
+- Update all modals to match the styling of the Register Modal on the Login Page
 - Refactor backend table data and remove unnecessary fields 
+- Ensure Update account/profile modals on Student & Admin pages work correctly and update page info
+- In chat (both Admin & Student page): on [ENTER] key press to submit a message to chat, fix the issue where a new line is added 
+- Fix update user profile modal's input title CSS issue (font turns white on hover) 
 
 # Login Page
-- Add a modal/page for password reset that employs firebase method to send password recovery email (example: https://auth.galvanize.com/forgot-password )
+- Add a modal/page for a password reset that employs the firebase method to send password recovery email (example: https://auth.galvanize.com/forgot-password )
 
 # Student Page
-- Continue to enhance "Edit Profile Information" Modal, remove unnecessary information
+- Update Student Page UI & modals to match new styling on the Login Page & Register Modal
+- Continue to enhance the "Edit Profile Information" Modal, remove unnecessary information
+- Hide checklist actions that are not applicable to the student, add a way to self-select what is applicable... modal maybe on first-time login?
 
 # Admin Page
-- 
+- Update Admin Page UI & modals to match new styling on the Login Page & Register Modal
+- On Admin Edit Page: make it so the currently logged-in account cannot delete itself
+- On Admin Edit Page: make it so deleting an admin also deletes their email/pass from firebase
+- On Admin Home/Student Detail Page (after clicking student): remove logout and chat (unnecessary)
+- On Admin Home/Student Detail Page (after clicking student): fix to allow non-case sensitive student first/last name search and to allow search by first or last name only
+- On Admin Home page: clicking a message icon (to message individual student) should auto-open messenger on the left side of the page
+
 
