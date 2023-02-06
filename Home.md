@@ -1,5 +1,5 @@
 # Welcome to the Hacking-Transitions Wiki!
-## (Created by MCSP-16 Team 1)
+(Created by MCSP-16 Team 1)
 
 # Table of Contents
 - [Application Overview](https://github.com/gschool-blue-ocean/hacking-transitions/wiki/Application-Overview)
