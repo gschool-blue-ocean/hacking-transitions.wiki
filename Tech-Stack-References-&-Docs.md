@@ -1,5 +1,6 @@
 # Tech Stack
 ## Next.js
+- *“Next.js is a React-based framework for building server-side rendered (SSR) and statically generated web applications. It offers automatic code splitting, optimized performance, static file serving, and API routes out-of-the-box to make it easier to build fast, scalable, and secure web applications. Additionally, Next.js has built-in support for environment-based configuration and optimized production builds, making it a popular choice for developing production-ready web applications.”* - ChatGPT
 - [Next.js 12 Tutorial (YouTube - Academind)](https://youtu.be/MFuwkrseXVE)
 - [Next.js Website](https://nextjs.org/) / [Next.js Docs](https://youtu.be/MFuwkrseXVE)
 
@@ -16,6 +17,10 @@
 - [Redux Tutorial (YouTube - The Net Ninja)](https://www.youtube.com/watch?v=iBUJVy8phqw)
 - [Redux vs. React-Query (YouTube - Jack Herrington)](https://youtu.be/LDS1ll93P-s)
 
+## Socket.io
+- *"Socket.IO is a JavaScript library for real-time web applications. It enables real-time, bidirectional communication between a client and a server over a single connection. It provides a WebSockets-based API for bidirectional communication between a client and a server, as well as a fallback mechanism for older browsers that do not support WebSockets. This makes it easy to build real-time applications, such as chat apps or online games, without having to worry about the underlying communication mechanisms."* - ChatGPT
+- [Socket.io Documentation](https://socket.io/docs/v4/)
+
 # Git Procedures & Workflow
 
 
@@ -24,7 +29,7 @@
 
 **Master Branch** - production level branch of the repo (main)
 
-**Dev Branch** - an “alternate timeline” of the main (master) branch, development level branch where new features can be implemented into the dev environment
+**Dev-Branch** - an “alternate timeline” of the main (master) branch, development-level branch where new features can be implemented into the dev environment
 
 **Feature Branch** - an “alternate timeline” of the Develop branch, useful for creating new features without breaking the dev repo
 
