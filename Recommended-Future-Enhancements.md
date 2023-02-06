@@ -20,6 +20,6 @@
 - On Admin Edit Page: make it so deleting an admin also deletes their email/pass from firebase
 - On Admin Home/Student Detail Page (after clicking student): remove logout and chat (unnecessary)
 - On Admin Home/Student Detail Page (after clicking student): fix to allow non-case sensitive student first/last name search and to allow search by first or last name only
-- On Admin Home page: clicking a message icon (to message individual student) should auto-open messenger on the left side of the page
+- Add functioning sort feature on chat home page for each category
 
 
