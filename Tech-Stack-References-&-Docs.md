@@ -23,13 +23,13 @@
 - *"Socket.IO is a JavaScript library for real-time web applications. It enables real-time, bidirectional communication between a client and a server over a single connection. It provides a WebSockets-based API for bidirectional communication between a client and a server, as well as a fallback mechanism for older browsers that do not support WebSockets. This makes it easy to build real-time applications, such as chat apps or online games, without having to worry about the underlying communication mechanisms."* - ChatGPT
 - [Socket.io Documentation](https://socket.io/docs/v4/)
 
-## Render
-- *"Render is a cloud-based platform that provides a comprehensive solution for web hosting, website building, and web design. It offers features such as automatic scaling, easy deployment, and automatic backups to make it easier for developers and designers to build, launch, and manage their web projects. Additionally, Render also provides seamless integration with other tools and services, making it a one-stop solution for all web development needs."* - ChatGPT
-- [Render: Deploy Next App as Node Server](https://render.com/docs/deploy-nextjs-app)
-
 ## Jest
 - *"Jest is a JavaScript testing framework developed by Facebook. It is a popular and widely used testing framework for JavaScript, particularly for React applications. Jest provides a comprehensive set of testing features such as automatic mocking, code coverage reports, and snapshot testing. Jest makes it easy to write and run tests for your JavaScript code, whether that's for your React components, your backend code, or your utility functions. It also has a fast and powerful testing engine that can run your tests in parallel, making it easy to run many tests quickly. Additionally, Jest provides a simple and intuitive API that makes it easy to write tests and assert the expected behavior of your code. Whether you are building a small application or a large, complex system, Jest can help you write tests that are fast, reliable, and easy to maintain."* - ChatGPT
 - [Jest.js Documentation](https://jestjs.io/docs/getting-started)
+
+## Render
+- *"Render is a cloud-based platform that provides a comprehensive solution for web hosting, website building, and web design. It offers features such as automatic scaling, easy deployment, and automatic backups to make it easier for developers and designers to build, launch, and manage their web projects. Additionally, Render also provides seamless integration with other tools and services, making it a one-stop solution for all web development needs."* - ChatGPT
+- [Render: Deploy Next App as Node Server](https://render.com/docs/deploy-nextjs-app)
 
 #
 # Git Procedures & Workflow
