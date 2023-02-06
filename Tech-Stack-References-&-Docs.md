@@ -1,4 +1,6 @@
 # Tech Stack
+- *Feel free to add to this page!*
+
 ## Next.js
 - *“Next.js is a React-based framework for building server-side rendered (SSR) and statically generated web applications. It offers automatic code splitting, optimized performance, static file serving, and API routes out-of-the-box to make it easier to build fast, scalable, and secure web applications. Additionally, Next.js has built-in support for environment-based configuration and optimized production builds, making it a popular choice for developing production-ready web applications.”* - ChatGPT
 - [Next.js 12 Tutorial (YouTube - Academind)](https://youtu.be/MFuwkrseXVE)
