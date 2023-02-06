@@ -11,12 +11,10 @@
 
 ## Redux
 - *“Redux is a JavaScript library for managing application state. It is often used with React to manage the state of a single-page application. Redux provides a centralized store for the application state and uses strict rules for updates to that state through actions and reducers. This helps to manage complex state changes and makes it easier to debug the application.”* - ChatGPT
-
-Links to getting started:
-[Redux Website](https://redux.js.org/) / [Redux Docs (Getting Started)](https://redux.js.org/introduction/getting-started)
-[Redux in 100 secs (YouTube - Fireship)](https://www.youtube.com/watch?v=_shA5Xwe8_4)
-[Redux Tutorial (YouTube - The Net Ninja)](https://www.youtube.com/watch?v=iBUJVy8phqw)
-[Redux vs. React-Query (YouTube - Jack Herrington)](https://youtu.be/LDS1ll93P-s)
+- [Redux Website](https://redux.js.org/) / [Redux Docs (Getting Started)](https://redux.js.org/introduction/getting-started)
+- [Redux in 100 secs (YouTube - Fireship)](https://www.youtube.com/watch?v=_shA5Xwe8_4)
+- [Redux Tutorial (YouTube - The Net Ninja)](https://www.youtube.com/watch?v=iBUJVy8phqw)
+- [Redux vs. React-Query (YouTube - Jack Herrington)](https://youtu.be/LDS1ll93P-s)
 
 # Git Procedures & Workflow
 
