@@ -7,7 +7,7 @@
 - Fix update user profile modal's input title CSS issue (font turns white on hover) 
 
 # Login Page
-- Add a modal/page for a password reset that employs the firebase method to send password recovery email (example: https://auth.galvanize.com/forgot-password )
+- On clicking "Forgot your password?": Redirects to a modal/page to request a password recovery/reset that employs the firebase method to send a password recovery email  (example: https://auth.galvanize.com/forgot-password ) ...see firebase web app docs
 
 # Student Page
 - Update Student Page UI & modals to match new styling on the Login Page & Register Modal
