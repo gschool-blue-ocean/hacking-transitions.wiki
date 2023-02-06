@@ -7,5 +7,6 @@
 - [Home](https://github.com/gschool-blue-ocean/hacking-transitions/wiki)
 - [Application Overview (START HERE)](https://github.com/gschool-blue-ocean/hacking-transitions/wiki/Application-Overview)
 - [Bug Fixes & Enhancements (MCSP-16)](https://github.com/gschool-blue-ocean/hacking-transitions/wiki/Bugs-Fixes-&-Enhancements-(MCSP-16))
+- [Deployment on Render](https://github.com/gschool-blue-ocean/hacking-transitions/wiki/Deployment-on-Render)
 - [Recommended Future Enhancements](https://github.com/gschool-blue-ocean/hacking-transitions/wiki/Recommended-Future-Enhancements)
 - [Tech Stack References & Docs](https://github.com/gschool-blue-ocean/hacking-transitions/wiki/Tech-Stack-References-&-Docs)
