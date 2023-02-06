@@ -23,6 +23,9 @@
 - *"Socket.IO is a JavaScript library for real-time web applications. It enables real-time, bidirectional communication between a client and a server over a single connection. It provides a WebSockets-based API for bidirectional communication between a client and a server, as well as a fallback mechanism for older browsers that do not support WebSockets. This makes it easy to build real-time applications, such as chat apps or online games, without having to worry about the underlying communication mechanisms."* - ChatGPT
 - [Socket.io Documentation](https://socket.io/docs/v4/)
 
+## Render
+- [Render: Deploy Next App as Node Server](https://render.com/docs/deploy-nextjs-app)
+
 #
 # Git Procedures & Workflow
 
