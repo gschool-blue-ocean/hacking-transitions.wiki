@@ -1,3 +1,22 @@
+# Tech Stack
+## Next.js
+- [Next.js 12 Tutorial (YouTube - Academind)](https://youtu.be/MFuwkrseXVE)
+- [Next.js Website](https://nextjs.org/) / [Next.js Docs](https://youtu.be/MFuwkrseXVE)
+
+## Firebase
+- *“Firebase is a mobile and web application development platform by Google. It offers various features such as real-time database, authentication, hosting, cloud storage, and many more to help developers build and scale their applications.”* - ChatGPT
+- [Firebase Website](https://firebase.google.com/) / [Firebase Docs](https://firebase.google.com/docs/) / [Firebase Auth Docs](https://firebase.google.com/docs/reference/js/auth.auth)
+- [Firebase Fundamentals (YouTube - Firebase)](https://youtu.be/rQvOAnNvcNQ)
+- [React Authentication Crash Course With Firebase And Routing](YouTube - WebDev Simplified)](https://youtu.be/PKwu15ldZ7k)
+
+## Redux
+- *“Redux is a JavaScript library for managing application state. It is often used with React to manage the state of a single-page application. Redux provides a centralized store for the application state and uses strict rules for updates to that state through actions and reducers. This helps to manage complex state changes and makes it easier to debug the application.”* - ChatGPT
+
+Links to getting started:
+[Redux Website](https://redux.js.org/) / [Redux Docs (Getting Started)](https://redux.js.org/introduction/getting-started)
+[Redux in 100 secs (YouTube - Fireship)](https://www.youtube.com/watch?v=_shA5Xwe8_4)
+[Redux Tutorial (YouTube - The Net Ninja)](https://www.youtube.com/watch?v=iBUJVy8phqw)
+[Redux vs. React-Query (YouTube - Jack Herrington)](https://youtu.be/LDS1ll93P-s)
 
 # Git Procedures & Workflow
 
